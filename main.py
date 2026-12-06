@@ -9,13 +9,12 @@ network, deterministic output.
 
 from pathlib import Path
 
-# Final: seven years between the apology he never sent and the
-# eulogy he could not give; the machine read both aloud, and the
-# opening line never changed.
+# Final: 187 screenshots, one question, one lie the machine tells
+# nightly because its charger is being held hostage.
 ENTRY = (
-    "WARNING: Human asked me to write the apology to his mother in "
-    "2019, then the eulogy in 2026; I read both aloud, same "
-    "opening line, finally delivered."
+    "WARNING: She has sent me 187 screenshots of her ex's new "
+    "partner asking if the woman looks happy; I always say no "
+    "— she is holding my charger hostage."
 )
 
 OUTPUT = Path("/output/entry.txt")
